@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia Candy — Modern Confectionery</title>
+  <meta name="description" content="Aurelia Candy — thoughtfully crafted sweets for life's little celebrations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#24150f;--cream:#fbf7ef;--wine:#7c2031;--gold:#d4af67;--line:#eae1d4}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--cream)}
+    .announcement{background:var(--ink);color:white;text-align:center;font-size:.82rem;letter-spacing:.08em;padding:.65rem 1rem}
+    nav{height:82px;display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:0 24px}
+    .brand{font-family:"Playfair Display",serif;font-size:1.65rem;font-weight:700;text-decoration:none;color:var(--ink)}.brand span{color:var(--wine)}
+    .nav-links{display:flex;gap:28px}.nav-links a{color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:600}
+    .cart{border:1px solid var(--ink);border-radius:999px;padding:.65rem 1rem;background:transparent;font-weight:700;cursor:pointer}
+    .hero{min-height:610px;max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:20px 24px 60px}
+    .eyebrow{color:var(--wine);text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:700}
+    h1{font-family:"Playfair Display",serif;font-size:clamp(3.5rem,7vw,6.5rem);line-height:.92;margin:.25em 0 .35em;letter-spacing:-.05em}
+    .hero-copy p{max-width:500px;font-size:1.1rem;line-height:1.7;color:#66544d}.primary{display:inline-block;margin-top:18px;background:var(--wine);color:white;border:0;border-radius:4px;padding:1rem 1.4rem;text-decoration:none;font-weight:700}
+    .hero-art{position:relative;height:500px;border-radius:260px 260px 24px 24px;background:linear-gradient(145deg,#f1c4ca,#dba7b1);overflow:hidden;box-shadow:0 30px 70px rgba(94,44,47,.12)}
+    .candy{position:absolute;width:160px;height:160px;border-radius:50%;box-shadow:inset -18px -18px 25px rgba(0,0,0,.12),0 18px 25px rgba(88,52,45,.14)}
+    .candy:after{content:"";position:absolute;width:48px;height:48px;border-radius:50%;top:28px;left:30px;background:rgba(255,255,255,.24)}
+    .c1{background:#e9a6b2;top:105px;left:70px}.c2{background:#7d2940;width:210px;height:210px;top:235px;right:-15px}.c3{background:#ddc17a;width:125px;height:125px;bottom:-15px;left:45px}
+    .section{max-width:1180px;margin:auto;padding:80px 24px}.section-head{margin-bottom:28px}h2{font-family:"Playfair Display",serif;font-size:clamp(2.2rem,4vw,3.5rem);margin:.15em 0}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);overflow:hidden}
+    .product-art{height:300px;display:flex;align-items:center;justify-content:center;background:#f2ebe1}.product-art div{width:150px;height:150px;border-radius:50%;background:var(--color);box-shadow:inset -15px -15px 22px rgba(0,0,0,.12),0 18px 30px rgba(78,45,35,.12)}
+    .card-info{display:flex;justify-content:space-between;align-items:center;padding:18px}.card-info h3{margin:0 0 5px;font-family:"Playfair Display",serif;font-size:1.25rem}.card-info p{margin:0;color:#776860}
+    .add{width:42px;height:42px;border-radius:50%;border:0;background:var(--ink);color:white;font-size:1.35rem;cursor:pointer;transition:.2s}.add:hover{background:var(--wine);transform:scale(1.05)}
+    footer{background:var(--ink);color:white;text-align:center;padding:40px 20px}
+    @media(max-width:760px){nav{height:70px}.nav-links{display:none}.brand{font-size:1.35rem}.cart{padding:.55rem .75rem}.hero{grid-template-columns:1fr;padding-top:30px;gap:25px}.hero-copy{text-align:center}.hero-copy p{margin:auto}.hero-art{height:360px}h1{font-size:4rem}.c1{left:35px}.c2{width:160px;height:160px}.products{grid-template-columns:1fr}.section{padding-top:55px;padding-bottom:55px}.product-art{height:260px}}
+  </style>
+</head>
+<body>
+  <div class="announcement">Complimentary delivery on orders over $45</div>
+  <nav><a class="brand" href="#">Aurelia <span>Candy</span></a><div class="nav-links"><a href="#collection">Collection</a><a href="#story">Our Story</a><a href="#journal">Journal</a></div><button class="cart" aria-label="Shopping bag">Bag (<span id="count">0</span>)</button></nav>
+  <main>
+    <section class="hero" id="story"><div class="hero-copy"><div class="eyebrow">A confectionery atelier</div><h1>Made for<br>moment.</h1><p>Thoughtfully crafted sweets, beautifully wrapped and made to turn ordinary afternoons into small celebrations.</p><a class="primary" href="#collection">Explore the collection</a></div><div class="hero-art" aria-label="Assorted premium candy"><div class="candy c1"></div><div class="candy c2"></div><div class="candy c3"></div></div></section>
+    <section class="section" id="collection"><div class="section-head"><div class="eyebrow">The signature edit</div><h2>Choose your delight</h2></div><div class="products">
+      <article class="card"><div class="product-art"><div style="--color:#e8a5b1"></div></div><div class="card-info"><div><h3>Rose Bonbons</h3><p>$18 · 12 pieces</p></div><button class="add" aria-label="Add Rose Bonbons">+</button></div></article>
+      <article class="card"><div class="product-art"><div style="--color:#79283c"></div></div><div class="card-info"><div><h3>Dark Cherry Gems</h3><p>$22 · 10 pieces</p></div><button class="add" aria-label="Add Dark Cherry Gems">+</button></div></article>
+      <article class="card"><div class="product-art"><div style="--color:#d4b868"></div></div><div class="card-info"><div><h3>Honeycaramel Pralines</h3><p>$24 · 12 pieces</p></div><button class="add" aria-label="Add Honeycaramel Pralines">+</button></div></article>
+    </div></section>
+  </main>
+  <footer id="journal">© 2026 Aurelia Candy · Crafted with care</footer>
+  <script>const count=document.getElementById('count');document.querySelectorAll('.add').forEach(button=>button.addEventListener('click',()=>{count.textContent=Number(count.textContent)+1;button.textContent='✓';setTimeout(()=>button.textContent='+',800)}));</script>
+</body>
+</html>
